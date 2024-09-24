@@ -1,4 +1,4 @@
-sql: 
+sql: <br>
 create database QLGV
 
 use QLGV
